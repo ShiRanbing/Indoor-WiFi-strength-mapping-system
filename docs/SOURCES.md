@@ -6,7 +6,7 @@
 
 - **作者**：石然冰（Shi Ranbing）
 - **题目**：室内 WiFi 信号强度映射系统的设计与研究 / Design and Research of an Indoor WiFi Signal Strength Mapping System
-- **学校与专业**：北京交通大学兰卡斯特大学学院，电子与通信工程
+- **学校与专业**：北京交通大学，电子与通信工程
 - **封面日期**：2025 年 5 月 3 日
 - **整理依据**：作者提供的 `21721065 Shi Ranbing Final Report.pdf`，共 47 个 PDF 页面。
 

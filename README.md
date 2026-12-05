@@ -124,6 +124,6 @@ python -m venv .venv
 
 ## 论文与来源
 
-石然冰，*《室内 WiFi 信号强度映射系统的设计与研究 / Design and Research of an Indoor WiFi Signal Strength Mapping System》*，北京交通大学兰卡斯特大学学院，电子与通信工程本科毕业设计，2025 年。
+石然冰，*《室内 WiFi 信号强度映射系统的设计与研究 / Design and Research of an Indoor WiFi Signal Strength Mapping System》*，北京交通大学，电子与通信工程本科毕业设计，2025 年。
 
 仓库文档结合论文和实际代码整理，图表出处及两者表述差异见[来源说明](docs/SOURCES.md)。本仓库尚未指定统一开源许可证；配套驱动的原有来源及权利归属应一并保留。
